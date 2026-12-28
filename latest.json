@@ -1,18 +1,18 @@
 {
-  "version": "1.0.4",
-  "versionCode": 5,
-  "publishedAt": "2026-12-28T23:06:15.984Z",
-  "notes": "Interfaz mas sencilla: quitada la seccion Fuentes; todos los catalogos activos por defecto. Incluye correccion de toques repetidos en Android",
+  "version": "1.0.5",
+  "versionCode": 6,
+  "publishedAt": "2026-12-28T23:21:24.830Z",
+  "notes": "Modo TV: transmite RoyaleTV completo al navegador de tu TV por Wi-Fi usando el celular como servidor; sigue funcionando en segundo plano",
   "windows": {
-    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.4/RoyaleTV-1.0.4-win-x64.zip",
-    "fileName": "RoyaleTV-1.0.4-win-x64.zip",
-    "sha256": "1934ecaede36a90a7ff94fa1d4a30ccc1c951e01ec331bd473df0545d6606be1",
-    "size": 161149267
+    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.5/RoyaleTV-1.0.5-win-x64.zip",
+    "fileName": "RoyaleTV-1.0.5-win-x64.zip",
+    "sha256": "df2755f3e600fb1d7683704a678dc3d71c0257bded7fe17c235e14f8242116ef",
+    "size": 161155481
   },
   "android": {
-    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.4/RoyaleTV-1.0.4-android.apk",
-    "fileName": "RoyaleTV-1.0.4-android.apk",
-    "sha256": "9b4bd2e0e25057cc4fa85f9462090d7941e2c1cdff914cbfa36c0a34d90bcdb8",
-    "size": 4963843
+    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.5/RoyaleTV-1.0.5-android.apk",
+    "fileName": "RoyaleTV-1.0.5-android.apk",
+    "sha256": "de77dd158398f2e6a7a4dfde6ba7ebb22cd1a715dcd596b748d63077078a976b",
+    "size": 4986393
   }
 }
