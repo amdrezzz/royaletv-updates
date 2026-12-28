@@ -6,8 +6,8 @@
   "windows": {
     "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.2/RoyaleTV-1.0.2-win-x64.zip",
     "fileName": "RoyaleTV-1.0.2-win-x64.zip",
-    "sha256": "756ef41ddc58e9ec2ef0672a483a9b0d1bb5988c20489c1452053ae23bccccd0",
-    "size": 161152436
+    "sha256": "3e34570a5311cfd7a0f406146dabaa3292a75697b26a70ea060bf8e1ee3cb8f3",
+    "size": 161152628
   },
   "android": {
     "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.2/RoyaleTV-1.0.2-android.apk",
