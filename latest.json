@@ -1,0 +1,18 @@
+{
+  "version": "1.0.1",
+  "versionCode": 2,
+  "publishedAt": "2026-12-28T22:19:58.947Z",
+  "notes": "Primera version con actualizaciones automaticas para PC y Android/TV",
+  "windows": {
+    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.1/RoyaleTV-1.0.1-win-x64.zip",
+    "fileName": "RoyaleTV-1.0.1-win-x64.zip",
+    "sha256": "3f20aa05dc0e713907ced8fdde5b7c5ff3b806a752b4ffb814a2728d99c742f4",
+    "size": 161151394
+  },
+  "android": {
+    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.1/RoyaleTV-1.0.1-android.apk",
+    "fileName": "RoyaleTV-1.0.1-android.apk",
+    "sha256": "f3c5590c38acce74c1a3c47836b09fc4c177b382757e015cafe03085f993892c",
+    "size": 4965887
+  }
+}
