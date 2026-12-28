@@ -1,18 +1,18 @@
 {
-  "version": "1.0.2",
-  "versionCode": 3,
-  "publishedAt": "2026-12-28T22:34:00.634Z",
-  "notes": "Actualizacion obligatoria al iniciar la app: si hay una version nueva, bloquea RoyaleTV hasta actualizar en PC y Android/TV",
+  "version": "1.0.3",
+  "versionCode": 4,
+  "publishedAt": "2026-12-28T22:57:04.153Z",
+  "notes": "Corregido bug en Android: tocar varias veces una serie ya no abre varios reproductores; pantalla de actualizacion obligatoria",
   "windows": {
-    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.2/RoyaleTV-1.0.2-win-x64.zip",
-    "fileName": "RoyaleTV-1.0.2-win-x64.zip",
-    "sha256": "3e34570a5311cfd7a0f406146dabaa3292a75697b26a70ea060bf8e1ee3cb8f3",
-    "size": 161152628
+    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.3/RoyaleTV-1.0.3-win-x64.zip",
+    "fileName": "RoyaleTV-1.0.3-win-x64.zip",
+    "sha256": "93f48845eac747db7031e98e04264d3d4bf59efa69958cb0350e8748839132ba",
+    "size": 161152846
   },
   "android": {
-    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.2/RoyaleTV-1.0.2-android.apk",
-    "fileName": "RoyaleTV-1.0.2-android.apk",
-    "sha256": "542195a63c90cd4d88c31af92fc66f8173dc3226c5fea0bbc3bc2cd57b7f1367",
-    "size": 4967243
+    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.3/RoyaleTV-1.0.3-android.apk",
+    "fileName": "RoyaleTV-1.0.3-android.apk",
+    "sha256": "ec970b40349d6151e90d9eaa4357a7b6a99f8552e0950528a77b8824ec9025a4",
+    "size": 4967291
   }
 }
