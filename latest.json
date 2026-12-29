@@ -1,18 +1,18 @@
 {
-  "version": "1.0.6",
-  "versionCode": 7,
-  "publishedAt": "2026-12-28T23:59:47.329Z",
-  "notes": "Modo TV corregido: detecta la IP WiFi real, inicia el servidor en segundo plano, autocomprueba la conexión y muestra diagnóstico; interfaz compatible con navegador de LG webOS 4.x (Chromium 53)",
+  "version": "1.0.7",
+  "versionCode": 8,
+  "publishedAt": "2026-12-29T00:16:41.508Z",
+  "notes": "Modo TV: evita que Android pause la transmision con la pantalla apagada (permiso de bateria y pantalla encendida), muestra la ultima conexion recibida desde el TV o laptop y refuerza el servicio en segundo plano",
   "windows": {
-    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.6/RoyaleTV-1.0.6-win-x64.zip",
-    "fileName": "RoyaleTV-1.0.6-win-x64.zip",
-    "sha256": "6b8f4ed3ce92438fb35726a7eba3bd18ebdbc97806500bf700196a9914379e2e",
-    "size": 163564818
+    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.7/RoyaleTV-1.0.7-win-x64.zip",
+    "fileName": "RoyaleTV-1.0.7-win-x64.zip",
+    "sha256": "122ee9fbe6ee2cdf487d3928e10716bfd77517d2d6dbf4e277c3d1e770a528bc",
+    "size": 163567399
   },
   "android": {
-    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.6/RoyaleTV-1.0.6-android.apk",
-    "fileName": "RoyaleTV-1.0.6-android.apk",
-    "sha256": "52c89870400fe16305f4ad5a1ae8100f6afccbbfc2cb8c12eb9680c3f2d7ef9d",
-    "size": 7409436
+    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.7/RoyaleTV-1.0.7-android.apk",
+    "fileName": "RoyaleTV-1.0.7-android.apk",
+    "sha256": "3e55c9cc96540f634a028eca09f348067e826520900260a73d4c7b3136221263",
+    "size": 7411964
   }
 }
