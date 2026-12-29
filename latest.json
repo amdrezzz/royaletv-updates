@@ -1,18 +1,18 @@
 {
-  "version": "1.0.7",
-  "versionCode": 8,
-  "publishedAt": "2026-12-29T00:16:41.508Z",
-  "notes": "Modo TV: evita que Android pause la transmision con la pantalla apagada (permiso de bateria y pantalla encendida), muestra la ultima conexion recibida desde el TV o laptop y refuerza el servicio en segundo plano",
+  "version": "1.0.8",
+  "versionCode": 9,
+  "publishedAt": "2026-12-29T00:34:26.048Z",
+  "notes": "Android 17: solicita el permiso de Red local / Dispositivos cercanos al activar Modo TV para que el TV y la laptop puedan conectarse al celular; aviso y boton Permitir red local en Ajustes",
   "windows": {
-    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.7/RoyaleTV-1.0.7-win-x64.zip",
-    "fileName": "RoyaleTV-1.0.7-win-x64.zip",
-    "sha256": "122ee9fbe6ee2cdf487d3928e10716bfd77517d2d6dbf4e277c3d1e770a528bc",
-    "size": 163567399
+    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.8/RoyaleTV-1.0.8-win-x64.zip",
+    "fileName": "RoyaleTV-1.0.8-win-x64.zip",
+    "sha256": "8162e494ec6f4a01456a6b3d4b0b46bf442bc061bb1088b8906fe6aa62472430",
+    "size": 163568309
   },
   "android": {
-    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.7/RoyaleTV-1.0.7-android.apk",
-    "fileName": "RoyaleTV-1.0.7-android.apk",
-    "sha256": "3e55c9cc96540f634a028eca09f348067e826520900260a73d4c7b3136221263",
-    "size": 7411964
+    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.8/RoyaleTV-1.0.8-android.apk",
+    "fileName": "RoyaleTV-1.0.8-android.apk",
+    "sha256": "68e11118fcc8d8e821f58f267a80205dc1feab78f6f272f198c87ee74dfdce28",
+    "size": 7413000
   }
 }
