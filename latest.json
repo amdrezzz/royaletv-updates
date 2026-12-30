@@ -1,18 +1,18 @@
 {
-  "version": "1.0.10",
-  "versionCode": 11,
-  "publishedAt": "2026-12-30T20:12:59.521Z",
-  "notes": "Anime corregido: One Punch Man retirado por audio japones/subtitulos en indonesio y 480p; Naruto Shippuden VOD completo 1-500 en espanol latino H.264 720p; retirado el canal en vivo Naruto Shippuden en portugues; reproductor Android prioriza audio y subtitulos en espanol",
+  "version": "1.0.11",
+  "versionCode": 12,
+  "publishedAt": "2026-12-30T20:36:33.839Z",
+  "notes": "Modo TV mejorado: carátulas por proxy, pantalla completa automática en TV, navegación con control remoto sin cursor, cambio de canales con arriba/abajo y reproducción en vivo más estable (buffer y reintentos).",
   "windows": {
-    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.10/RoyaleTV-1.0.10-win-x64.zip",
-    "fileName": "RoyaleTV-1.0.10-win-x64.zip",
-    "sha256": "f397bcc88f74a3fa4ac9aa2e8a66ab73cb8d406e2fb4ca2526e35a891b5953af",
-    "size": 163575567
+    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.11/RoyaleTV-1.0.11-win-x64.zip",
+    "fileName": "RoyaleTV-1.0.11-win-x64.zip",
+    "sha256": "8dfb1d42742022b4822713512f05d03c3d039f1ac735441fa4b8d4c256b56c01",
+    "size": 163579271
   },
   "android": {
-    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.10/RoyaleTV-1.0.10-android.apk",
-    "fileName": "RoyaleTV-1.0.10-android.apk",
-    "sha256": "0a83d9f9f69aa6a337061e5a2482c2989c6be383ece626aa2fa7caf0b1e404cc",
-    "size": 7418712
+    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.11/RoyaleTV-1.0.11-android.apk",
+    "fileName": "RoyaleTV-1.0.11-android.apk",
+    "sha256": "e7589b045f6f1bcd143fcc7735035d1ee507ac5e6a3086ebc77e1262cbcfbe76",
+    "size": 7422068
   }
 }
