@@ -1,18 +1,18 @@
 {
-  "version": "1.0.13",
-  "versionCode": 14,
-  "publishedAt": "2026-12-30T21:03:02.896Z",
-  "notes": "Modo TV compatible con el puntero del Magic Remote: desplazamiento automático al llevar el puntero a los bordes del catálogo, botón flotante «▲ Arriba» y cambio de canal en vivo tocando o manteniendo el puntero en los bordes superior/inferior o con la rueda.",
+  "version": "1.0.14",
+  "versionCode": 15,
+  "publishedAt": "2026-12-30T21:15:16.151Z",
+  "notes": "Canales en vivo corregidos: se eliminó el reinicio automático que cortaba la carga inicial y el cambio de canal accidental por el puntero; se mantiene el soporte para control, pantalla completa y rueda.",
   "windows": {
-    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.13/RoyaleTV-1.0.13-win-x64.zip",
-    "fileName": "RoyaleTV-1.0.13-win-x64.zip",
-    "sha256": "751daa22903671433142bec0ab3c485f7c1ef8b4e6c1d2c89a0ca2c6b01144a7",
-    "size": 163581930
+    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.14/RoyaleTV-1.0.14-win-x64.zip",
+    "fileName": "RoyaleTV-1.0.14-win-x64.zip",
+    "sha256": "7574977af073895a06034f7154ba2e317d084cc3195a936c2e21dc96a3deb352",
+    "size": 163581723
   },
   "android": {
-    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.13/RoyaleTV-1.0.13-android.apk",
-    "fileName": "RoyaleTV-1.0.13-android.apk",
-    "sha256": "be7a5c93d13346d7e16c10879fd7a4b43c12845fc624d80be748f6ec3f6a3771",
-    "size": 7424632
+    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.14/RoyaleTV-1.0.14-android.apk",
+    "fileName": "RoyaleTV-1.0.14-android.apk",
+    "sha256": "e5feab28eb4ea494a82673f821f2dbd6859452e5756cc8e222eedb9522b4e096",
+    "size": 7424616
   }
 }
