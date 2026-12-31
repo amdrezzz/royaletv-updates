@@ -1,18 +1,18 @@
 {
-  "version": "1.0.16",
-  "versionCode": 17,
-  "publishedAt": "2026-12-31T00:16:21.880Z",
-  "notes": "Android corregido: las carátulas de las plataformas ya se ven completas, barra de navegación inferior con Inicio, Buscar, En vivo, Películas, Series y Más (Estrenos, Anime, Telenovelas, Favoritos y Ajustes), y contenido ajustado debajo de la barra de estado/hora y de la barra de navegación del teléfono.",
+  "version": "1.0.17",
+  "versionCode": 18,
+  "publishedAt": "2026-12-31T17:24:11.584Z",
+  "notes": "Catálogo ampliado: Gumball (240 eps), El Maravillosamente Extraño Mundo de Gumball (20 eps), Tío Grandpa (149 eps), más series de Cartoon Network, Tooncast, Disney XD y 19 películas famosas. Reproducción HLS mejorada.",
   "windows": {
-    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.16/RoyaleTV-1.0.16-win-x64.zip",
-    "fileName": "RoyaleTV-1.0.16-win-x64.zip",
-    "sha256": "1e0dc7795469f56ef9eb1b067a5b2ed6f7b18e81a1b940f844012f47c0c0590b",
-    "size": 163676937
+    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.17/RoyaleTV-1.0.17-win-x64.zip",
+    "fileName": "RoyaleTV-1.0.17-win-x64.zip",
+    "sha256": "75917cd771114ac9db89fc0798ab795b04c2291268986bd9c6658e9eaf54d994",
+    "size": 163910894
   },
   "android": {
-    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.16/RoyaleTV-1.0.16-android.apk",
-    "fileName": "RoyaleTV-1.0.16-android.apk",
-    "sha256": "b2d7d123c8f3272819813def3951c6d10bc94b0daa9efe36f305bc9afd6377bf",
-    "size": 7521048
+    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.17/RoyaleTV-1.0.17-android.apk",
+    "fileName": "RoyaleTV-1.0.17-android.apk",
+    "sha256": "dfd2686543c92503083a79d78cea9c690ad276d2b07dc9ecb5e882210a5696dc",
+    "size": 7755904
   }
 }
