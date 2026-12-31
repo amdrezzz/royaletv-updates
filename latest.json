@@ -1,18 +1,18 @@
 {
-  "version": "1.0.15",
-  "versionCode": 16,
-  "publishedAt": "2026-12-30T23:50:39.801Z",
-  "notes": "Catálogo ampliado: +200% de anime (39 series y 23 películas, incluido One Punch Man en español latino T1 y T2), +61 series de plataformas (154 en total), nueva fila y filtro de series colombianas, sección de películas de anime y búsqueda mejorada. Modo TV: botones en pantalla para subir/bajar el catálogo y recorrer filas horizontales, cursor visible y controles CH + / CH − en canales en vivo.",
+  "version": "1.0.16",
+  "versionCode": 17,
+  "publishedAt": "2026-12-31T00:16:21.880Z",
+  "notes": "Android corregido: las carátulas de las plataformas ya se ven completas, barra de navegación inferior con Inicio, Buscar, En vivo, Películas, Series y Más (Estrenos, Anime, Telenovelas, Favoritos y Ajustes), y contenido ajustado debajo de la barra de estado/hora y de la barra de navegación del teléfono.",
   "windows": {
-    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.15/RoyaleTV-1.0.15-win-x64.zip",
-    "fileName": "RoyaleTV-1.0.15-win-x64.zip",
-    "sha256": "648c9fb5beb031b344fef8c71aaf1d28e382f70a54dd23ccb58138be9bf1b607",
-    "size": 163674354
+    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.16/RoyaleTV-1.0.16-win-x64.zip",
+    "fileName": "RoyaleTV-1.0.16-win-x64.zip",
+    "sha256": "1e0dc7795469f56ef9eb1b067a5b2ed6f7b18e81a1b940f844012f47c0c0590b",
+    "size": 163676937
   },
   "android": {
-    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.15/RoyaleTV-1.0.15-android.apk",
-    "fileName": "RoyaleTV-1.0.15-android.apk",
-    "sha256": "a5cbbe30c20df1fa3c7300f06240ee5675066ccbe7e57e1683413dcc429be292",
-    "size": 7518988
+    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.16/RoyaleTV-1.0.16-android.apk",
+    "fileName": "RoyaleTV-1.0.16-android.apk",
+    "sha256": "b2d7d123c8f3272819813def3951c6d10bc94b0daa9efe36f305bc9afd6377bf",
+    "size": 7521048
   }
 }
