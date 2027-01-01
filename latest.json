@@ -1,18 +1,18 @@
 {
-  "version": "1.0.20",
-  "versionCode": 21,
-  "publishedAt": "2027-01-01T19:02:25.988Z",
-  "notes": "Corrección de emergencia para la reproducción de películas en Modo TV.",
+  "version": "1.0.21",
+  "versionCode": 22,
+  "publishedAt": "2027-01-01T20:31:56.454Z",
+  "notes": "Modo TV más rápido: catálogo optimizado, carga automática de más títulos y corrección de películas.",
   "windows": {
-    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.20/RoyaleTV-1.0.20-win-x64.zip",
-    "fileName": "RoyaleTV-1.0.20-win-x64.zip",
-    "sha256": "21eb0f13a5d99b245c9ce4d10db74a779bc772ff8979d4564365ba3132479632",
-    "size": 164657968
+    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.21/RoyaleTV-1.0.21-win-x64.zip",
+    "fileName": "RoyaleTV-1.0.21-win-x64.zip",
+    "sha256": "7a20f6416d2497e4e011d2ad8e70e9eeda0a6a93efe0f312ab27eea1e878eb35",
+    "size": 164658315
   },
   "android": {
-    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.20/RoyaleTV-1.0.20-android.apk",
-    "fileName": "RoyaleTV-1.0.20-android.apk",
-    "sha256": "148f12c5d35a3883070809278a9e543963c0506fd46e9d382eb2564e435b1206",
-    "size": 8503796
+    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.21/RoyaleTV-1.0.21-android.apk",
+    "fileName": "RoyaleTV-1.0.21-android.apk",
+    "sha256": "b8e5ec5c7f01d8454a051e52e756101e6b7d03691b7cda68add575d440104ff5",
+    "size": 8504728
   }
 }
