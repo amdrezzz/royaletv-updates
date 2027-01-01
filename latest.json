@@ -1,18 +1,18 @@
 {
-  "version": "1.0.18",
-  "versionCode": 19,
-  "publishedAt": "2027-01-01T00:42:36.035Z",
-  "notes": "Agregados catálogos de Paramount+, HBO y Disney+ con nuevos resolvedores y series en español latino.",
+  "version": "1.0.19",
+  "versionCode": 20,
+  "publishedAt": "2027-01-01T03:57:07.759Z",
+  "notes": "Menú más limpio y navegación ágil, doble atrás para salir en Android, splash corregido, Los Simpson completos en español latino y mejoras en catálogos.",
   "windows": {
-    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.18/RoyaleTV-1.0.18-win-x64.zip",
-    "fileName": "RoyaleTV-1.0.18-win-x64.zip",
-    "sha256": "ec2c1f5ad51202c709a6ee8fb014e8a0fa47631ddcc4d64109c6267addf59669",
-    "size": 164613017
+    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.19/RoyaleTV-1.0.19-win-x64.zip",
+    "fileName": "RoyaleTV-1.0.19-win-x64.zip",
+    "sha256": "3fbc5767c4d15b156f334ef96ab5f0ffe3aec11902051caa6048dc50dc473a0a",
+    "size": 164627530
   },
   "android": {
-    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.18/RoyaleTV-1.0.18-android.apk",
-    "fileName": "RoyaleTV-1.0.18-android.apk",
-    "sha256": "3ed8ce39b5e7e702d45e7a46ba8d855305debe7b65e9c728d96b7a592a88a870",
-    "size": 8458664
+    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.19/RoyaleTV-1.0.19-android.apk",
+    "fileName": "RoyaleTV-1.0.19-android.apk",
+    "sha256": "04575019067316923fd82380aa982348c8462057a379044beb134718eb235cb1",
+    "size": 8472520
   }
 }
