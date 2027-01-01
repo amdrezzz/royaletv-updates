@@ -1,18 +1,18 @@
 {
-  "version": "1.0.23",
-  "versionCode": 24,
-  "publishedAt": "2027-01-01T20:59:49.708Z",
-  "notes": "Corrección de Modo TV: página de TV restaurada en LG y catálogo optimizado.",
+  "version": "1.0.24",
+  "versionCode": 25,
+  "publishedAt": "2027-01-01T21:36:35.434Z",
+  "notes": "",
   "windows": {
-    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.23/RoyaleTV-1.0.23-win-x64.zip",
-    "fileName": "RoyaleTV-1.0.23-win-x64.zip",
-    "sha256": "a328087d5a2a327c9b81b665efc873f5bd851cb948adf5a2fabb713aadd30e83",
-    "size": 164658244
+    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.24/RoyaleTV-1.0.24-win-x64.zip",
+    "fileName": "RoyaleTV-1.0.24-win-x64.zip",
+    "sha256": "e63bb83926240950970ca965b7fbfa5b606bc4b7ae94d16c63e93c0e7312796a",
+    "size": 164658563
   },
   "android": {
-    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.23/RoyaleTV-1.0.23-android.apk",
-    "fileName": "RoyaleTV-1.0.23-android.apk",
-    "sha256": "4e9a4c749f31d66bb8861c21bd287d478bc124b3dc124abfb4efb95963efa6e7",
-    "size": 8504208
+    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.24/RoyaleTV-1.0.24-android.apk",
+    "fileName": "RoyaleTV-1.0.24-android.apk",
+    "sha256": "1897dc9a1dbd6f4a9366237ff6a102db7cb1c507a6bce84d40d8db106f27f5ba",
+    "size": 8504496
   }
 }
