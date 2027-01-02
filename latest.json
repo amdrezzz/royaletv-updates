@@ -1,18 +1,18 @@
 {
-  "version": "1.0.29",
-  "versionCode": 30,
-  "publishedAt": "2027-01-02T00:11:00.351Z",
+  "version": "1.0.30",
+  "versionCode": 31,
+  "publishedAt": "2027-01-02T00:28:49.979Z",
   "notes": "",
   "windows": {
-    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.29/RoyaleTV-1.0.29-win-x64.zip",
-    "fileName": "RoyaleTV-1.0.29-win-x64.zip",
-    "sha256": "4d082d8948d6b7c5ee9ed75c204dff2372d1c9ee0217a097efbd77ca882bd8da",
-    "size": 164673374
+    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.30/RoyaleTV-1.0.30-win-x64.zip",
+    "fileName": "RoyaleTV-1.0.30-win-x64.zip",
+    "sha256": "78865226bbc755bfff7766a4f7927fe1ad43cbe8095d3b40e47af2d0566aeca4",
+    "size": 164675122
   },
   "android": {
-    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.29/RoyaleTV-1.0.29-android.apk",
-    "fileName": "RoyaleTV-1.0.29-android.apk",
-    "sha256": "44764c7e42e510637d6a4d5f07d4c397ace9573c1b22265b98a0fa3b37d65d8e",
-    "size": 8517980
+    "url": "https://github.com/amdrezzz/royaletv-updates/releases/download/v1.0.30/RoyaleTV-1.0.30-android.apk",
+    "fileName": "RoyaleTV-1.0.30-android.apk",
+    "sha256": "b4693ab17b5e8c3e11d1dedece7fb2315b80b014c9f6c242818650acf1c4b916",
+    "size": 8519536
   }
 }
